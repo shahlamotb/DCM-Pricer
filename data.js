@@ -1,7 +1,7 @@
 // Written by the Excel macro ExportPricerData. Do not edit by hand; re-run the macro instead.
 const DATA = {
-  "asOf": "28 Dec 2026 01:07",
-  "updatedUtc": "2026-12-27T22:07:56Z",
+  "asOf": "28 Dec 2026 01:13",
+  "updatedUtc": "2026-12-27T22:13:14Z",
   "source": "Bloomberg (CBBT)",
   "ust": {"3": 4.849456, "5": 4.862235, "7": 4.931203, "10": 5.027635, "30": 5.433032},
   "nip": 0,
